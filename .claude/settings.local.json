@@ -1,0 +1,13 @@
+{
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "playwright"
+  ],
+  "permissions": {
+    "allow": [
+      "Bash(nx start:*)",
+      "Bash(npx nx*)",
+      "Bash(uv run:*)"
+    ]
+  }
+}
