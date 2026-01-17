@@ -1,3 +1,7 @@
+# hidden
+-bak/
+*.bak
+
 # Ignore built designer assets
 designer/dist/
 .venv/
@@ -764,3 +768,6 @@ lf
 thoughts
 .plans
 training/
+
+vite.config.*.timestamp*
+vitest.config.*.timestamp*

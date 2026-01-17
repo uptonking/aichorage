@@ -1,0 +1,42 @@
+{
+  "name": "llamafarm",
+  "version": "1.0.0",
+  "description": "Enterprise AI capabilities on your own hardware. No cloud required.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "example": "examples",
+    "test": "test"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/llama-farm/llamafarm.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/llama-farm/llamafarm/issues"
+  },
+  "homepage": "https://github.com/llama-farm/llamafarm#readme",
+  "devDependencies": {
+    "@nx/eslint": "21.6.8",
+    "@nx/jest": "21.6.8",
+    "@nx/vite": "21.6.8",
+    "@nx/web": "21.6.8",
+    "@vitejs/plugin-react": "^5.1.2",
+    "@vitest/ui": "^3.0.0",
+    "eslint": "^9.39.2",
+    "jest": "^30.2.0",
+    "jiti": "2.4.2",
+    "nx": "21.6.8",
+    "rollup-plugin-visualizer": "^6.0.5",
+    "vite": "^7.3.1",
+    "vitest": "^3.2.4"
+  },
+  "dependencies": {}
+}
